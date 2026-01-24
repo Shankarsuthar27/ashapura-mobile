@@ -21,7 +21,7 @@ export default function ProductCard({ product, onOpen, phone }: Props) {
   );
 
   return (
-    <article className="overflow-hidden rounded-2xl border bg-white shadow-sm hover:shadow-md transition">
+    <article className="card card-hover p-4 overflow-hidden rounded-2xl border bg-white shadow-sm hover:shadow-md transition">
       <button
         onClick={() => onOpen(product)}
         className="block w-full text-left"

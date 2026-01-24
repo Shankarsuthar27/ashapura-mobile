@@ -14,8 +14,8 @@ export default function ProductsPage() {
   const [filter, setFilter] = useState<string>("All");
   const [selected, setSelected] = useState<Product | null>(null);
 
-  const mobileBrands = ["All", "Samsung", "Redmi", "Realme", "Vivo", "Oppo", "Apple"];
-  const accessoryTypes = ["All", "Earphones", "Charger", "Cable", "Cover", "Powerbank"];
+  const mobileBrands = ["All", "Samsung", "Redmi", "Realme","Vivo", "Oppo", "Apple"];
+  const accessoryTypes = ["TV", "AC", "Cooler", "Inverter", "Fridge", "Washing Machine"];
 
   const filtered = useMemo(() => {
     const base = products.filter((p) => p.category === tab);
@@ -70,7 +70,7 @@ export default function ProductsPage() {
                 setFilter("All");
               }}
             >
-              Accessories
+             Electronics
             </button>
           </div>
 

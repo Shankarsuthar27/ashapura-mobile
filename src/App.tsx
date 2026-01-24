@@ -7,7 +7,11 @@ import Contact from "./pages/Contact";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-white text-zinc-900">
+  <div className="min-h-screen bg-white text-zinc-900">
+   
+   
+       <div className="app-container py-6 sm:py-8" >
+    
       <Navbar />
       <Routes>
         <Route path="/" element={<Home />} />
@@ -16,5 +20,6 @@ export default function App() {
       </Routes>
       <Footer />
     </div>
+     </div>
   );
 }

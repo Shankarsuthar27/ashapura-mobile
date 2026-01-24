@@ -10,18 +10,18 @@ export type AccessorySpecs = {
 
 export type Product = {
   id: string;
-  category: "mobile" | "accessory";
+  category: "mobile" | "accessory" ;
   name: string;
   image: string;
   stockLabel: "In Stock" | "Limited";
   tags: string[];
   brand?: string; // mobile
-  type?: "Earphones" | "Charger" | "Cable" | "Cover" | "Powerbank"; // accessory
+  type?: "TV" | "AC" | "Cooler" | "Inverter" | "Fridge" | "Washing Machine"; // accessory
   specs: MobileSpecs | AccessorySpecs;
 };
 
 export const products: Product[] = [
- 
+
   {
     id: "m1",
     category: "mobile",
@@ -107,7 +107,7 @@ export const products: Product[] = [
   {
     id: "a1",
     category: "accessory",
-    type: "Earphones",
+    type: "TV",
     name: "Wired Earphones (3.5mm)",
     image: "https://images.unsplash.com/photo-1518441902117-f0a31b6f8fa5?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "In Stock",
@@ -117,8 +117,8 @@ export const products: Product[] = [
   {
     id: "a2",
     category: "accessory",
-    type: "Charger",
-    name: "Fast Charger 20W",
+    type: "AC",
+    name: "AC",
     image: "https://images.unsplash.com/photo-1583863788434-e58a36330b04?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "In Stock",
     tags: ["Fast charge", "Safe"],
@@ -127,8 +127,8 @@ export const products: Product[] = [
   {
     id: "a3",
     category: "accessory",
-    type: "Cable",
-    name: "Type-C Cable 1m",
+    type: "Cooler",
+    name: "Cooler",
     image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "Limited",
     tags: ["Durable", "Fast data"],
@@ -137,8 +137,8 @@ export const products: Product[] = [
   {
     id: "a4",
     category: "accessory",
-    type: "Cover",
-    name: "Silicone Back Cover (Sample)",
+    type: "Inverter",
+    name: "Inverter",
     image: "https://images.unsplash.com/photo-1526401485004-2fda9f1c7643?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "In Stock",
     tags: ["Protection", "Slim"],
@@ -147,8 +147,8 @@ export const products: Product[] = [
   {
     id: "a5",
     category: "accessory",
-    type: "Powerbank",
-    name: "Powerbank 10000mAh",
+    type: "Fridge",
+    name: "Fridge",
     image: "https://images.unsplash.com/photo-1585338431525-2e6dfb53a3e0?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "In Stock",
     tags: ["Travel", "Dual output"],
@@ -157,8 +157,8 @@ export const products: Product[] = [
   {
     id: "a6",
     category: "accessory",
-    type: "Earphones",
-    name: "Bluetooth Neckband (Sample)",
+    type: "TV",
+    name: "TV",
     image: "https://images.unsplash.com/photo-1518443895914-5d57e4c21d4d?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "Limited",
     tags: ["Bluetooth", "Bass"],
@@ -167,8 +167,8 @@ export const products: Product[] = [
   {
     id: "a7",
     category: "accessory",
-    type: "Charger",
-    name: "Dual USB Charger",
+    type: "AC",
+    name: "AC",
     image: "https://images.unsplash.com/photo-1583863788434-e58a36330b04?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "In Stock",
     tags: ["2 ports", "Reliable"],
@@ -177,11 +177,57 @@ export const products: Product[] = [
   {
     id: "a8",
     category: "accessory",
-    type: "Cable",
-    name: "Lightning Cable (Sample)",
+    type: "Cooler",
+    name: "Cooler",
     image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
     stockLabel: "Limited",
     tags: ["iPhone", "Fast charge"],
     specs: { compatibility: "iPhone/iPad (Lightning)" },
   },
+
+  {
+ id: "a9",
+    category: "accessory",
+    type: "Washing Machine",
+    name: "Washing Machine",
+    image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
+    stockLabel: "Limited",
+    tags: ["iPhone", "Fast charge"],
+    specs: { compatibility: "iPhone/iPad (Lightning)" },
+  },
+ 
+  {
+ id: "a10",
+    category: "accessory",
+    type: "Washing Machine",
+    name: "Washing Machine",
+    image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
+    stockLabel: "Limited",
+    tags: ["iPhone", "Fast charge"],
+    specs: { compatibility: "iPhone/iPad (Lightning)" },
+  },
+
+ 
+  {
+ id: "a11",
+    category: "accessory",
+    type: "Inverter",
+    name: "Inverter",
+    image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
+    stockLabel: "Limited",
+    tags: ["iPhone", "Fast charge"],
+    specs: { compatibility: "iPhone/iPad (Lightning)" },
+  },
+ 
+  {
+ id: "a12",
+    category: "accessory",
+    type: "Fridge",
+    name: "Voltas Fridge",
+    image: "https://images.unsplash.com/photo-1609592285214-5b2e4b1a7c18?w=1200&q=80&auto=format&fit=crop",
+    stockLabel: "Limited",
+    tags: ["Voltas", "Fast charge"],
+    specs: { compatibility: "" },
+  },
+
 ];
