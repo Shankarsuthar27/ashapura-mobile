@@ -54,7 +54,7 @@ function ImageCarousel({
         className="flex transition-transform duration-700 ease-out"
         style={trackStyle}
       >
-        {slides.map((s, i) => (
+        {slides.map((s) => (
           <div key={s.src} className="w-full flex-none">
             <div className="relative h-56 sm:h-64 md:h-72">
               <img
@@ -62,7 +62,7 @@ function ImageCarousel({
                 alt={s.alt}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/60 via-black/10 to-transparent" />
               <div className="absolute bottom-0 p-4 text-white">
                 <p className="text-sm font-semibold">{s.title}</p>
                 <p className="text-sm opacity-90">{s.subtitle}</p>
