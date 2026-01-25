@@ -1,8 +1,9 @@
 import { NavLink, useLocation } from "react-router-dom";
 import { buildWhatsAppLink } from "../utils/whatsapp";
 
+
 const SHOP_NAME = "Ashapura Mobile";
-const TAGLINE = "Mobiles • Accessories • Repair";
+const TAGLINE = "Mobiles • Electronics • Repair";
 
 function cn({ isActive }: { isActive: boolean }) {
   return isActive
@@ -12,13 +13,17 @@ function cn({ isActive }: { isActive: boolean }) {
 
 export default function Navbar() {
   const location = useLocation();
-  const waLink = buildWhatsAppLink(`Hi, I want to inquire about products. (${location.pathname})`);
+  const waLink = buildWhatsAppLink(`Hi Lalit suthar, I want to inquire about products. (${location.pathname})`);
 
   return (
     <header className="sticky top-0 z-40 border-b bg-white/90 backdrop-blur">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
-        <div className="min-w-0">
-          <p className="truncate text-lg font-semibold text-black">{SHOP_NAME}</p>
+        <div className="min-w-0 ">
+          <div className="flex justify-center items-center gap-2 mb-1">
+             <img src="/src/assets/logo.png" alt="Ashapura Mobile Logo" className="h-19" />
+          <p className="truncate text-lg font-semibold text-black">{SHOP_NAME}</p></div>
+         
+          
           <p className="truncate text-xs text-zinc-600">{TAGLINE}</p>
         </div>
 

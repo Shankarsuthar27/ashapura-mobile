@@ -8,7 +8,7 @@ export default function Footer() {
     <footer className="border-t bg-white">
       <div className="mx-auto grid max-w-6xl gap-6 px-4 py-10 md:grid-cols-3">
         <div>
-          <p className="text-sm font-semibold">Your Shop</p>
+          <p className="text-sm font-semibold">Ashapur mobile</p>
           <p className="mt-2 text-sm text-zinc-600">
             Offline mobile & electronics store. Product showcase only — contact for price.
           </p>
@@ -40,7 +40,7 @@ export default function Footer() {
       </div>
 
       <div className="border-t py-4 text-center text-xs text-zinc-500">
-        © {new Date().getFullYear()} Your Shop. All rights reserved.
+        © {new Date().getFullYear()} Ashapura mobile. All rights reserved.
       </div>
     </footer>
   );
